@@ -1,0 +1,6 @@
+{
+  "name": "RetailOS",
+  "description": "Next-Gen Omnichannel POS & Supply Intelligence Engine with real-time financial ROI forecasting, live data ingestion pipeline, and 8 highly-dense workspace simulation modules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
